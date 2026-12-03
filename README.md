@@ -1,57 +1,22 @@
-::: {align="center"}
-```{=html}
-<h1>
-```
-Hi, I'm Zihad Hossen 👋
-```{=html}
-</h1>
-```
-```{=html}
-<h3>
-```
-Software Developer · AI/ML Research Enthusiast · Technical Builder
-```{=html}
-</h3>
-```
-```{=html}
-<p>
-```
-I build practical software projects across web development, computer
-graphics, and intelligent systems. I enjoy learning by building,
-experimenting, and documenting what I create.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<a href="https://www.linkedin.com/in/zihad-hossen-ai/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">`{=html}
-`</a>`{=html}
-`<a href="https://scholar.google.com/citations?user=ui_hwWMAAAAJ">`{=html}
-`<img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar">`{=html}
-`</a>`{=html} `<a href="https://github.com/Zihad-098">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
-:::
+# Hi, I'm Zihad Hossen 👋
 
-------------------------------------------------------------------------
+### Software Developer | AI/ML Research Enthusiast | Technical Builder
+
+I build practical software projects across web development, computer graphics, and intelligent systems. I enjoy learning by building, experimenting, and documenting what I create.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zihad-hossen-ai/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ui_hwWMAAAAJ)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zihad-098)
+
+---
 
 ## 👨‍💻 About Me
 
--   I enjoy building software across **full-stack web development**,
-    **computer graphics**, and **AI-driven applications**.
--   Developed a **MERN-stack Hospital Management System** covering core
-    hospital operations.
--   Created a **3D Hospital Walkthrough** project using **C++, OpenGL,
-    and freeglut**.
--   Interested in **Explainable AI (XAI), Machine Learning, Deep
-    Learning, Computer Vision, and Medical Image Analysis**.
--   I value practical implementation, clear documentation, reproducible
-    experiments, and continuous learning.
+- I enjoy building software across **full-stack web development**, **computer graphics**, and **AI-driven applications**.
+- Developed a **MERN-stack Hospital Management System** covering core hospital operations.
+- Created a **3D Hospital Walkthrough** project using **C++, OpenGL, and freeglut**.
+- Interested in **Machine Learning, Deep Learning, Explainable AI (XAI), Computer Vision, and Medical Image Analysis**.
+- I value practical implementation, clear documentation, reproducible experiments, and continuous learning.
 
 ## 🧰 Technologies & Tools
 
@@ -71,18 +36,18 @@ experimenting, and documenting what I create.
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Computer Graphics & Development Tools**
+**Computer Graphics & Tools**
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual
-Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
 **Currently Exploring**
 
-Machine Learning · Deep Learning · Explainable AI · Computer Vision ·
-Medical Image Analysis
+Machine Learning · Deep Learning · Explainable AI · Computer Vision · Medical Image Analysis
+
+---
 
 ## 🚀 Selected Projects
 
@@ -90,77 +55,56 @@ Medical Image Analysis
 
 A full-stack hospital management application built with the MERN stack.
 
--   React and Vite frontend
--   Node.js and Express REST API
--   MongoDB database
--   Authentication and core hospital modules, including doctor and
-    patient management, appointments, medical records, billing,
-    pharmacy, laboratory, and nursing
+- React and Vite frontend
+- Node.js and Express backend
+- MongoDB database
+- Core hospital modules for doctor and patient management, appointments, medical records, billing, pharmacy, laboratory, and nursing
 
-[View
-repository](https://github.com/Zihad-098/AI-Hospital-Management-System)
+[View Repository](https://github.com/Zihad-098/AI-Hospital-Management-System)
 
-> Note: AI-based disease prediction and clinical decision-support
-> features are planned future extensions; they are not presented as
-> implemented features.
+> AI-based disease prediction and clinical decision-support features are future extensions, not currently implemented features.
 
-### 2. 3D Hospital Walkthrough --- C++ / OpenGL
+### 2. 3D Hospital Walkthrough — C++ / OpenGL
 
-A computer-graphics project that models a hospital campus with a movable
-camera, lighting, and animated elements.
+A computer-graphics project that models a hospital environment with a movable camera, lighting, and animated elements.
 
--   Built with C++, OpenGL, GLU, and freeglut
--   Includes entrance, emergency, outpatient, and patient-cabin areas
--   Features camera movement, lighting, and timer-based animation
+- Built with C++, OpenGL, GLU, and freeglut
+- Hospital areas include entrance, emergency, outpatient, and patient-cabin sections
+- Features camera movement, lighting, and timer-based animation
 
-[View project
-overview](https://github.com/Zihad-098/3D-Hospital-Walkthrough-OpenGL)
+[View Repository](https://github.com/Zihad-098/3D-Hospital-Walkthrough-OpenGL)
 
 ### 3. Live Web Projects
 
--   [My First GitHub
-    Website](https://zihad-098.github.io/my-first-github/)
--   [Problem Will Never
-    Last](https://zihad-098.github.io/problem-will-never-last/)
+- [My First GitHub Website](https://zihad-098.github.io/my-first-github/)
+- [Problem Will Never Last](https://zihad-098.github.io/problem-will-never-last/)
 
 ### 4. More Projects
 
--   [Food Restaurant Website
-    Project](https://github.com/Zihad-098/food-resturant-project)
+- [Food Restaurant Website Project](https://github.com/Zihad-098/food-resturant-project)
 
-## 🔬 Research Highlight
+---
 
-**An Explainable Stacking Ensemble Framework with Disagreement-Aware
-Feature Selection for Loan Approval Prediction**
+## 🔬 Research Interests
 
-First-author conference paper presented at **IEEE Region 10 Symposium
-(TENSYMP 2026)**.
-
-Research themes: stacking ensemble learning, disagreement-aware feature
-selection, explainable AI, and loan approval prediction.
-
-[View the paper in the IEEE TENSYMP 2026
-programme](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
+- Explainable Artificial Intelligence (XAI)
+- Machine Learning and Deep Learning
+- Feature Selection and Ensemble Learning
+- Computer Vision and Medical Image Analysis
 
 ## 🎯 Current Focus
 
--   Building well-documented software projects.
--   Strengthening full-stack development and C++ programming.
--   Exploring machine learning and explainable AI research.
--   Developing practical projects that connect software engineering with
-    AI.
+- Building well-documented software projects.
+- Strengthening full-stack development and C++ programming.
+- Exploring machine learning and explainable AI research.
+- Developing practical projects that connect software engineering with AI.
 
 ## 🤝 Connect With Me
 
--   **LinkedIn:**
-    [linkedin.com/in/zihad-hossen-ai](https://www.linkedin.com/in/zihad-hossen-ai/)
--   **Google Scholar:** [View research
-    profile](https://scholar.google.com/citations?user=ui_hwWMAAAAJ)
--   **GitHub:** [github.com/Zihad-098](https://github.com/Zihad-098)
+- **LinkedIn:** [linkedin.com/in/zihad-hossen-ai](https://www.linkedin.com/in/zihad-hossen-ai/)
+- **Google Scholar:** [Research Profile](https://scholar.google.com/citations?user=ui_hwWMAAAAJ)
+- **GitHub:** [github.com/Zihad-098](https://github.com/Zihad-098)
 
-------------------------------------------------------------------------
+---
 
-::: {align="center"}
-`<i>`{=html}Learn continuously · Build thoughtfully · Share
-openly`</i>`{=html}
-:::
+<p align="center"><i>Learn continuously · Build thoughtfully · Share openly</i></p>
