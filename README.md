@@ -1,31 +1,40 @@
-
 <p align="center">
-  <img src="./neon_ai_developer_portfolio_banner.png"
-       width="100%"
-       alt="Zihad Hossen - Developer Portfolio">
+  <img
+    src="./neon_ai_developer_portfolio_banner.png"
+    width="100%"
+    alt="Zihad Hossen - Software Developer, AI/ML Research Enthusiast, and Technical Builder"
+  />
 </p>
 
 ---
 
-#About Me | Building Software & Exploring AI
+## About Me | Building Software & Exploring AI
 
 **Software Developer | AI/ML Research Enthusiast | Technical Builder**
 
 I build practical software applications, explore computer graphics, and work on research-driven ideas in artificial intelligence and machine learning.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zihad-hossen-ai/)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ui_hwWMAAAAJ)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zihad-098)
+<p align="center">
+  <a href="https://www.linkedin.com/in/zihad-hossen-ai/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=ui_hwWMAAAAJ">
+    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+  <a href="https://github.com/Zihad-098">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 What I Work On
 
-- I develop software with an interest in full-stack applications and computer graphics.
-- I have built a hospital management application using the **MERN stack**.
-- I have developed a 3D hospital environment using **C++, OpenGL, and freeglut**.
-- My research interests include **Artificial Intelligence, Machine Learning, Explainable AI (XAI), and intelligent decision-support systems**.
-- I value practical implementation, clear documentation, experimentation, and continuous learning.
+- Full-stack application development and practical software solutions.
+- Hospital management applications using the **MERN stack**.
+- 3D computer graphics projects using **C++, OpenGL, and freeglut**.
+- Artificial Intelligence, Machine Learning, Explainable AI (XAI), and intelligent decision-support systems.
+- Practical implementation, clear documentation, experimentation, and continuous learning.
 
 ## 🧰 Technologies & Tools
 
@@ -46,7 +55,7 @@ I build practical software applications, explore computer graphics, and work on 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-**Computer Graphics & Tools**
+**Computer Graphics & Development Tools**
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -88,7 +97,7 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 - Timer-based ambulance and character animations
 - Detailed hospital objects and equipment
 
-**Technology:** C++, OpenGL, GLU, freeglut, Visual Studio 2022.
+**Technology:** C++, OpenGL, GLU, freeglut, and Visual Studio 2022.
 
 [View Project Repository](https://github.com/Zihad-098/3D-Hospital-Walkthrough-OpenGL)
 
@@ -102,7 +111,7 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 **Research areas:** Explainable Artificial Intelligence, stacking ensemble learning, disagreement-aware feature selection, and loan approval prediction.
 
-[View TENSYMP 2026 programme entry](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
+[View TENSYMP 2026 Programme Entry](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
 
 ---
 
@@ -129,4 +138,6 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 ---
 
-*Learn continuously · Build thoughtfully · Share openly*
+<p align="center">
+  <em>Learn continuously · Build thoughtfully · Share openly</em>
+</p>
