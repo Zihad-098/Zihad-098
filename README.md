@@ -7,7 +7,7 @@
 
 ---
 
-# Hi, I'm Zihad Hossen 👋
+#About Me | Building Software & Exploring AI
 
 **Software Developer | AI/ML Research Enthusiast | Technical Builder**
 
