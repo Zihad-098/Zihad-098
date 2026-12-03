@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./neon_ai_developer_portfolio_banner.png"
+    src="<img width="2244" height="701" alt="neon_ai_developer_portfolio_banner" src="https://github.com/user-attachments/assets/039b7753-8ba9-4021-8b91-b5ca58f7c0b3" />"
     alt="Zihad Hossen - Software Developer and AI/ML Research Enthusiast"
     width="100%"
   />
