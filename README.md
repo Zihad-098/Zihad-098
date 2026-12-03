@@ -130,6 +130,19 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 - Exploring machine learning and explainable AI research.
 - Turning research ideas into practical, reproducible projects.
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Zihad-098&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github"
+    alt="Zihad's GitHub Statistics"
+  />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [Zihad Hossen](https://www.linkedin.com/in/zihad-hossen-ai/)
