@@ -1,12 +1,11 @@
 
 <p align="center">
-  <img
-    src="./neon_ai_developer_portfolio_banner.png"
-    alt="Zihad Hossen - Software Developer and AI/ML Research Enthusiast"
-    width="100%"
-  />
+  <img src="./neon_ai_developer_portfolio_banner.png"
+       width="100%"
+       alt="Zihad Hossen - Developer Portfolio">
 </p>
 
+---
 
 # Hi, I'm Zihad Hossen 👋
 
