@@ -1,9 +1,5 @@
 <p align="center">
-  <img
-    src="./neon_ai_developer_portfolio_banner.png"
-    width="100%"
-    alt="Zihad Hossen - Software Developer, AI/ML Research Enthusiast, and Technical Builder"
-  />
+  <img src="./neon_ai_developer_portfolio_banner.png" width="100%" alt="Zihad Hossen - Software Developer, AI/ML Research Enthusiast, and Technical Builder" />
 </p>
 
 ---
@@ -15,15 +11,9 @@
 I build practical software applications, explore computer graphics, and work on research-driven ideas in artificial intelligence and machine learning.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zihad-hossen-ai/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=ui_hwWMAAAAJ">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
-  </a>
-  <a href="https://github.com/Zihad-098">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/zihad-hossen-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com/citations?user=ui_hwWMAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://github.com/Zihad-098"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -107,11 +97,18 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 ### An Explainable Stacking Ensemble Framework with Disagreement-Aware Feature Selection for Loan Approval Prediction
 
-**First-author conference paper** presented at **IEEE Region 10 Symposium (TENSYMP 2026)**, Penang, Malaysia.
+**First-author conference paper** published in the **2026 IEEE Region 10 Symposium (TENSYMP 2026)**, Penang, Malaysia.
 
 **Research areas:** Explainable Artificial Intelligence, stacking ensemble learning, disagreement-aware feature selection, and loan approval prediction.
 
-[View TENSYMP 2026 Programme Entry](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
+<p>
+  <a href="https://ieeexplore.ieee.org/abstract/document/11704048">
+    <img src="https://img.shields.io/badge/Read%20on-IEEE%20Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="Read on IEEE Xplore" />
+  </a>
+</p>
+
+- **IEEE Xplore:** [View Official Publication](https://ieeexplore.ieee.org/abstract/document/11704048)
+- **Conference Programme:** [View TENSYMP 2026 Programme Entry](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
 
 ---
 
@@ -135,19 +132,13 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Zihad-098&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github"
-    alt="Zihad's GitHub Statistics"
-  />
+  <img src="https://github-stats-extended.vercel.app/api?username=Zihad-098&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="Zihad's GitHub Statistics" />
 </p>
 
 ## 💻 Most Used Programming Languages
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts"
-    alt="Zihad's Most Used Programming Languages"
-  />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true&amp;exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts" alt="Zihad's Most Used Programming Languages" />
 </p>
 
 ---
