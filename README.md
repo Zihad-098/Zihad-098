@@ -134,7 +134,6 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 ## 📊 GitHub Statistics
 
-
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=Zihad-098&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github"
@@ -142,6 +141,14 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
   />
 </p>
 
+## 💻 Most Used Programming Languages
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts"
+    alt="Zihad's Most Used Programming Languages"
+  />
+</p>
 
 ---
 
