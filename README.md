@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./neon_ai_developer_portfolio_banner.png"
+    alt="Zihad Hossen - Software Developer and AI/ML Research Enthusiast"
+    width="100%"
+  />
+</p>
+
 # Hi, I'm Zihad Hossen 👋
 
 **Software Developer | AI/ML Research Enthusiast | Technical Builder**
