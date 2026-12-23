@@ -1,6 +1,6 @@
-&#x20;\<p align="center">
-&#x20; \<img src="./github_banner.png" width="100%" alt="Zihad Hossen - Software Developer and AI/ML Research Enthusiast" />
-\</p>
+<p align="center">
+  <img src="./github_banner.png" width="100%" alt="Zihad Hossen - Software Developer and AI/ML Research Enthusiast" />
+</p>
 
 ---
 
@@ -10,11 +10,11 @@
 
 I build practical software applications, explore computer graphics, and work on research-driven ideas in artificial intelligence and machine learning.
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/zihad-hossen-ai/](https://www.linkedin.com/in/zihad-hossen-ai/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>
-&#x20; \<a href="[https://scholar.google.com/citations?user=ui_hwWMAAAAJ](https://scholar.google.com/citations?user=ui_hwWMAAAAJ)">\<img src="[https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge\&logo=googlescholar\&logoColor=white)" alt="Google Scholar" />\</a>
-&#x20; \<a href="[https://github.com/Zihad-098](https://github.com/Zihad-098)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />\</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zihad-hossen-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com/citations?user=ui_hwWMAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://github.com/Zihad-098"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ---
 
@@ -30,27 +30,27 @@ I build practical software applications, explore computer graphics, and work on 
 
 **Programming Languages**
 
-
-
-
-\
-
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Web Development**
 
-
-
-
-
-\
-
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 **Computer Graphics & Development Tools**
 
-
-
-\
-
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
 ---
 
@@ -61,7 +61,6 @@ I build practical software applications, explore computer graphics, and work on 
 A full-stack web application for managing core hospital operations, including authentication and key hospital workflows.
 
 **Main modules**
-
 - Doctor and patient management
 - Appointments and medical records
 - Billing and pharmacy
@@ -82,7 +81,6 @@ A full-stack web application for managing core hospital operations, including au
 A 3D hospital campus developed as a Computer Graphics Lab project using C++ and OpenGL.
 
 **Project highlights**
-
 - Four explorable areas: entrance, emergency department, outpatient department, and patient cabins
 - OpenGL-based 3D scene modelling, lighting, shading, and depth testing
 - Free camera movement, turning, height control, and reset
@@ -103,11 +101,11 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 **Research areas:** Explainable Artificial Intelligence, stacking ensemble learning, disagreement-aware feature selection, and loan approval prediction.
 
-\<p>
-&#x20; \<a href="[https://ieeexplore.ieee.org/abstract/document/11704048](https://ieeexplore.ieee.org/abstract/document/11704048)">
-&#x20;   \<img src="[https://img.shields.io/badge/Read%20on-IEEE%20Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white](https://img.shields.io/badge/Read%20on-IEEE%20Xplore-00629B?style=for-the-badge\&logo=ieee\&logoColor=white)" alt="Read on IEEE Xplore" />
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://ieeexplore.ieee.org/abstract/document/11704048">
+    <img src="https://img.shields.io/badge/Read%20on-IEEE%20Xplore-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="Read on IEEE Xplore" />
+  </a>
+</p>
 
 - **IEEE Xplore:** [View Official Publication](https://ieeexplore.ieee.org/abstract/document/11704048)
 - **Conference Programme:** [View TENSYMP 2026 Programme Entry](https://ieeemy.org/tensymp2026/day-1-29-6-2026-monday/)
@@ -133,13 +131,15 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=Zihad-098&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Zihad-098\&show_icons=true\&include_all_commits=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="Zihad's GitHub Statistics" /> \</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Zihad-098&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Zihad's GitHub Statistics" />
+</p>
 
 ## 💻 Most Used Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&layout=compact&langs_count=8&theme=github_dark&hide_border=true&exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts](https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098\&layout=compact\&langs_count=8\&theme=github_dark\&hide_border=true\&exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts)" alt="Zihad's Most Used Programming Languages" />
-\</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&layout=compact&langs_count=8&theme=github_dark&hide_border=true&exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts" alt="Zihad's Most Used Programming Languages" />
+</p>
 
 ---
 
@@ -151,6 +151,6 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 
 ---
 
-\<p align="center">
-&#x20; \<em>Learn continuously · Build thoughtfully · Share openly\</em>
-\</p>
+<p align="center">
+  <em>Learn continuously · Build thoughtfully · Share openly</em>
+</p>
