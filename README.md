@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./neon_ai_developer_portfolio_banner.png" width="100%" alt="Zihad Hossen - Software Developer, AI/ML Research Enthusiast, and Technical Builder" />
+ <p align="center">
+  <img src="./github_profile_under_1mb.jpg" width="100%" alt="Zihad Hossen - Professional Profile Photo" />
 </p>
 
 ---
@@ -132,13 +132,13 @@ A 3D hospital campus developed as a Computer Graphics Lab project using C++ and 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Zihad-098&amp;show_icons=true&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="Zihad's GitHub Statistics" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Zihad-098&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Zihad's GitHub Statistics" />
 </p>
 
 ## 💻 Most Used Programming Languages
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true&amp;exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts" alt="Zihad's Most Used Programming Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zihad-098&layout=compact&langs_count=8&theme=github_dark&hide_border=true&exclude_repo=Initial-project,food-resturant-project,problem-will-never-last,my-first-github,sunglass-huts" alt="Zihad's Most Used Programming Languages" />
 </p>
 
 ---
